@@ -1,14 +1,14 @@
 {
-  "versionCode": 64,
-  "versionName": "59",
-  "title": "Sticker Pro 59 · Backup no Google Drive",
+  "versionCode": 105,
+  "versionName": "60",
+  "title": "Sticker Pro 60 · Editor de vídeo + otimização",
   "notes": [
-    "Backup dos pacotes, originais, edições e predefinições no seu Google Drive",
-    "Restaurar tudo ao trocar de celular ou formatar",
-    "Backup automático diário ou semanal, só no Wi-Fi",
-    "Restauração segura: se algo falhar, volta como estava",
-    "Nova tela em Ajustes → Backup no Google Drive"
+    "Inverter e Vai e volta nas figurinhas animadas",
+    "Juntar até 6 vídeos e GIFs numa figurinha, com lápis Editar em cada trecho",
+    "Cortar o trecho com tira de miniaturas, sem travar",
+    "Rascunho automático no editor da figurinha",
+    "App mais leve, animadas na lista do pacote e foto maior no Estúdio"
   ],
-  "url": "https://drive.google.com/file/d/1QjksZKs8iieMYOU9Vdm3RUDwEn9I41Tr/view?usp=drivesdk",
+  "url": "https://drive.google.com/file/d/1iC0ALRa-LDWhjYEgoxP_FZaCZFATb-eQ/view?usp=drivesdk",
   "kyotoUrl": "https://linktr.ee/kyotoct"
 }
