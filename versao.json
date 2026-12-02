@@ -1,14 +1,14 @@
 {
-  "versionCode": 105,
-  "versionName": "60",
-  "title": "Sticker Pro 60 · Editor de vídeo + otimização",
+  "versionCode": 106,
+  "versionName": "61",
+  "title": "Sticker Pro 61 · Editor de vídeo parte 3",
   "notes": [
-    "Inverter e Vai e volta nas figurinhas animadas",
-    "Juntar até 6 vídeos e GIFs numa figurinha, com lápis Editar em cada trecho",
-    "Cortar o trecho com tira de miniaturas, sem travar",
-    "Rascunho automático no editor da figurinha",
-    "App mais leve, animadas na lista do pacote e foto maior no Estúdio"
+    "Uma compressão só: a animada converte uma vez, ao sair dela (ou em Converter agora)",
+    "Juntar ao vivo: a prévia toca todos os trechos na ordem, sem converter",
+    "Enquadramento próprio (Encaixar ou Preencher) em cada trecho do Juntar",
+    "Porcentagem ao importar vídeos grandes",
+    "Ver como ficou: a figurinha pronta no tamanho da conversa"
   ],
-  "url": "https://drive.google.com/file/d/1iC0ALRa-LDWhjYEgoxP_FZaCZFATb-eQ/view?usp=drivesdk",
+  "url": "https://drive.google.com/file/d/1CFCnbhl-0XqgDVIu0xtcPjhH7c5K9Agg/view?usp=drivesdk",
   "kyotoUrl": "https://linktr.ee/kyotoct"
 }
