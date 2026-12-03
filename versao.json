@@ -1,14 +1,14 @@
 {
-  "versionCode": 106,
-  "versionName": "61",
-  "title": "Sticker Pro 61 · Editor de vídeo parte 3",
+  "versionCode": 107,
+  "versionName": "62",
+  "title": "Sticker Pro 62 · Estúdio de Vídeo",
   "notes": [
-    "Uma compressão só: a animada converte uma vez, ao sair dela (ou em Converter agora)",
-    "Juntar ao vivo: a prévia toca todos os trechos na ordem, sem converter",
-    "Enquadramento próprio (Encaixar ou Preencher) em cada trecho do Juntar",
-    "Porcentagem ao importar vídeos grandes",
-    "Ver como ficou: a figurinha pronta no tamanho da conversa"
+    "Estúdio estilo Lightroom também nas figurinhas animadas (botão Estúdio)",
+    "Luz e Cor no vídeo inteiro",
+    "HSL e Curva de tons nas animadas",
+    "Detalhe e Efeitos em todos os quadros, inclusive no Juntar",
+    "Predefinições para fotos e vídeos, quadro da prévia e prévia Em movimento"
   ],
-  "url": "https://drive.google.com/file/d/1CFCnbhl-0XqgDVIu0xtcPjhH7c5K9Agg/view?usp=drivesdk",
+  "url": "https://drive.google.com/file/d/12aOheIT3vFByWBy_Dm2-o652mTqGWGzS/view?usp=drivesdk",
   "kyotoUrl": "https://linktr.ee/kyotoct"
 }
