@@ -1,14 +1,14 @@
 {
-  "versionCode": 107,
-  "versionName": "62",
-  "title": "Sticker Pro 62 · Estúdio de Vídeo",
+  "versionCode": 108,
+  "versionName": "62.1",
+  "title": "Sticker Pro 62.1 · Estúdio de Vídeo parte 2",
   "notes": [
-    "Estúdio estilo Lightroom também nas figurinhas animadas (botão Estúdio)",
-    "Luz e Cor no vídeo inteiro",
-    "HSL e Curva de tons nas animadas",
-    "Detalhe e Efeitos em todos os quadros, inclusive no Juntar",
-    "Predefinições para fotos e vídeos, quadro da prévia e prévia Em movimento"
+    "Linha do tempo: cortar pedaços do meio e congelar um quadro",
+    "Texto, emoji e GIF com hora para aparecer e sumir",
+    "Estúdio de Vídeo no formato da figurinha, com Em movimento no FPS real",
+    "GIPHY rola e escolhe no primeiro toque",
+    "Editor de animadas com visual novo e ajuda do Estúdio de Vídeo"
   ],
-  "url": "https://drive.google.com/file/d/12aOheIT3vFByWBy_Dm2-o652mTqGWGzS/view?usp=drivesdk",
+  "url": "https://drive.google.com/file/d/1hdgvekWXRy9OAI96_jbTw099q2rjJO1i/view?usp=drivesdk",
   "kyotoUrl": "https://linktr.ee/kyotoct"
 }
